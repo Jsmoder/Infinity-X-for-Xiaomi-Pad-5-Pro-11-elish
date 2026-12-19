@@ -25,6 +25,8 @@ Direct links:
 - ROM zip — [`Project_Infinity-X-3.12-elish-18.12.2026-GAPPS-UNOFFICIAL.zip`](../../releases/download/v3.12-20261218/Project_Infinity-X-3.12-elish-18.12.2026-GAPPS-UNOFFICIAL.zip)
 - Boot images — [`boot.img`](../../releases/download/v3.12-20261218/boot.img) / [`vendor_boot.img`](../../releases/download/v3.12-20261218/vendor_boot.img)
 - `super.img` (4.0 GiB) is hosted on the mirror listed in the release notes.
+- Mirror for Chinese users (China Mobile Cloud): [yun.139.com](https://yun.139.com/shareweb/#/w/i/2zwSo5DrHAHqq)
+- Discussion thread: [XDA](https://xdaforums.com/t/rom-unofficial-16-elish-project-infinity-x-3-12-for-xiaomi-pad-5-pro-11-wifi.4813609/)
 
 ## Device
 
@@ -109,6 +111,8 @@ Telegram: [@killtele](https://t.me/killtele)
 - 刷机包 — [`Project_Infinity-X-3.12-elish-18.12.2026-GAPPS-UNOFFICIAL.zip`](../../releases/download/v3.12-20261218/Project_Infinity-X-3.12-elish-18.12.2026-GAPPS-UNOFFICIAL.zip)
 - 引导镜像 — [`boot.img`](../../releases/download/v3.12-20261218/boot.img) / [`vendor_boot.img`](../../releases/download/v3.12-20261218/vendor_boot.img)
 - `super.img`（4.0 GiB）体积超出 GitHub 单文件上限，见发布说明中的网盘镜像。
+- 国内镜像（中国移动云盘）：[yun.139.com](https://yun.139.com/shareweb/#/w/i/2zwSo5DrHAHqq)
+- 讨论帖：[XDA](https://xdaforums.com/t/rom-unofficial-16-elish-project-infinity-x-3-12-for-xiaomi-pad-5-pro-11-wifi.4813609/)
 
 ## 设备信息
 
